@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-label="Instalación: un solo comando descarga, verifica e instala radio-pi y muestra la dirección del panel, el usuario y la contraseña">
+  <title>Instalación en un solo comando</title>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#21262D" stroke-width="1" opacity=".55"/></pattern>
+    <radialGradient id="glowG"><stop offset="0" stop-color="#00C896" stop-opacity=".16"/><stop offset="1" stop-color="#00C896" stop-opacity="0"/></radialGradient>
+    <clipPath id="win"><rect width="1200" height="430" rx="14"/></clipPath>
+    <clipPath id="c0"><rect x="30" y="78" height="30" width="0"><animate attributeName="width" from="0" to="1346" begin="0.6s" dur="1.8s" fill="freeze"/></rect></clipPath>
+  </defs>
+  <style>
+    text { font-family: ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace; font-size: 16px; white-space: pre; }
+    .cursor { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+  </style>
+  <g clip-path="url(#win)">
+    <rect width="1200" height="430" fill="#0D1117"/><rect width="1200" height="430" fill="url(#grid)"/>
+    <circle cx="1050" cy="390" r="300" fill="url(#glowG)"/>
+    <rect width="1200" height="44" fill="#161B22"/><rect y="44" width="1200" height="1" fill="#30363D"/>
+    <circle cx="26" cy="22" r="7" fill="#FF5F57"/><circle cx="50" cy="22" r="7" fill="#FEBC2E"/><circle cx="74" cy="22" r="7" fill="#28C840"/>
+    <text x="600" y="27" text-anchor="middle" fill="#8B949E" style="font-size:13px">ssh pi@raspberrypi — instalación</text>
+    <text x="36" y="100" clip-path="url(#c0)"><tspan fill="#00C896">pi@raspberrypi</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~ $ </tspan><tspan fill="#F0F6FC">curl -fsSL https://github.com/…/radio-pi-releases/releases/latest/download/get.sh | sudo bash</tspan></text><text x="36" y="134" opacity="0"><tspan fill="#A371F7">📻 radio-pi · instalador</tspan><animate attributeName="opacity" from="0" to="1" begin="2.9s" dur=".2s" fill="freeze"/></text><text x="36" y="168" opacity="0"><tspan fill="#8B949E">→ Descargando radio-pi 2.0.0 </tspan><tspan fill="#00C896">✓ SHA-256 correcto</tspan><animate attributeName="opacity" from="0" to="1" begin="3.35s" dur=".2s" fill="freeze"/></text><text x="36" y="202" opacity="0"><tspan fill="#8B949E">→ Instalando: ffmpeg, panel, servicios, cortafuegos…</tspan><animate attributeName="opacity" from="0" to="1" begin="3.8000000000000003s" dur=".2s" fill="freeze"/></text><text x="36" y="236" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="4.25s" dur=".2s" fill="freeze"/></text><text x="36" y="270" opacity="0"><tspan fill="#A371F7">╭─ </tspan><tspan fill="#F0F6FC">radio-pi 2.0.0 instalado</tspan><animate attributeName="opacity" from="0" to="1" begin="4.43s" dur=".2s" fill="freeze"/></text><text x="36" y="304" opacity="0"><tspan fill="#A371F7">│  Panel:       </tspan><tspan fill="#00C896">http://192.168.1.37:8080</tspan><animate attributeName="opacity" from="0" to="1" begin="4.609999999999999s" dur=".2s" fill="freeze"/></text><text x="36" y="338" opacity="0"><tspan fill="#A371F7">│  Usuario:     </tspan><tspan fill="#F0F6FC">admin</tspan><animate attributeName="opacity" from="0" to="1" begin="4.789999999999999s" dur=".2s" fill="freeze"/></text><text x="36" y="372" opacity="0"><tspan fill="#A371F7">│  Contraseña:  </tspan><tspan fill="#F0F6FC">Xq7v2KpL9wR4mZ8a</tspan><tspan fill="#6E7681">   ← apúntala</tspan><animate attributeName="opacity" from="0" to="1" begin="4.969999999999999s" dur=".2s" fill="freeze"/></text><text x="36" y="406" opacity="0"><tspan fill="#A371F7">╰─ </tspan><tspan fill="#8B949E">Ahora: sube música, pega la clave de YouTube y ▶ Iniciar</tspan><animate attributeName="opacity" from="0" to="1" begin="5.149999999999999s" dur=".2s" fill="freeze"/></text>
+    <rect class="cursor" x="36" y="418" width="10" height="22" fill="#00C896" opacity="0"><animate attributeName="opacity" from="0" to="1" begin="5.329999999999998s" dur=".1s" fill="freeze"/></rect>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="429" rx="14" fill="none" stroke="#30363D"/>
+</svg>
